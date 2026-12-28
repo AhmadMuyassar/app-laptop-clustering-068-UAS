@@ -7,9 +7,9 @@ Aplikasi web interaktif berbasis **Streamlit** untuk memetakan spesifikasi dan h
 - **Fitur Utama:** `Inches`, `Ram_GB`, `Weight_kg`, `Cpu_GHz`, `Price_euros`.
 - **Pemodelan:** Perbandingan **K-Means** vs **Agglomerative Clustering (Ward)** pada `K = 2–6`. Dipilih **K-Means (K=3)** karena unggul pada `K=3` (Silhouette Score **0.3320** vs **0.3229**) dan mendukung prediksi langsung untuk data baru.
 - **Segmen Pasar:**
-  - **Cluster 0 — Gaming & Workstation** (183 unit)
-  - **Cluster 1 — Ultrabook & Portabel** (445 unit)
-  - **Cluster 2 — Everyday Notebook** (647 unit)
+  - **Cluster 0 = Gaming & Workstation** (183 unit)
+  - **Cluster 1 = Ultrabook & Portabel** (445 unit)
+  - **Cluster 2 = Everyday Notebook** (647 unit)
 
 ## Struktur Folder
 app-laptop-clustering/
