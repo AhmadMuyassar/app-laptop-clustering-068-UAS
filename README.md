@@ -13,8 +13,6 @@ Aplikasi web interaktif berbasis **Streamlit** untuk memetakan spesifikasi dan h
 
 ## Struktur Folder
 app-laptop-clustering/
-├── .streamlit/
-│   └── config.toml
 ├── dataset/
 │   └── laptop_price.csv
 ├── model_laptop_kmeans.pkl
